@@ -1,0 +1,13 @@
+{
+  "name": "first_game",
+  "version": "1.0.0",
+  "description": "Simple Snake game in TypeScript with HTML5 Canvas",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}
